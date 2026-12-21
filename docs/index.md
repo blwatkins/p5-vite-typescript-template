@@ -4,7 +4,7 @@ description: 'A template project for using p5.js with TypeScript and Vite.'
 layout: 'page'
 ---
 
-## About This Project
+## About
 
 A template project for using p5.js with TypeScript and Vite.
 
