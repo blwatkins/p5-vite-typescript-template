@@ -66,15 +66,13 @@ Development server settings live alongside the build configuration in `vite.conf
 
 ### Available npm Scripts
 
-- `npm run lint:js` - lint repository files with `eslint.config.js.mjs`
-- `npm run lint:ts` - lint repository files with `eslint.config.ts.mjs`
-- `npm run lint:all` - run both lint configurations in sequence
+- `npm run lint` - lint repository files
 - `npm run compile` - compile the sketch source code with `tsc` to check for TypeScript errors; this script does not emit any compiled files
 - `npm run build` - check for TypeScript errors then build the production bundle with `vite`
-- `npm run preview` - check for TypeScript errors then preview the production bundle with `vite preview`; this script will open a new browser window
-- `npm run dev` - check for TypeScript errors then start a localhost development server with `vite`; this script will open a new browser window
-- `npm run test` - placeholder for a future test runner; the template ships none, and the script exits with an error until one is added
-- `npm run validate` - run `lint:all` and `build` in sequence
+- `npm run preview` - check for TypeScript errors then preview the production bundle with `vite preview`; this script opens a new browser window
+- `npm run dev` - check for TypeScript errors then start a localhost development server with `vite`; this script opens a new browser window
+- `npm run test` - placeholder for a future test runner; the template ships none, and the script exits with an error until you add one
+- `npm run validate` - run `lint` and `build` in sequence
 
 ## Resources and References
 
