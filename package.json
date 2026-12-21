@@ -17,7 +17,7 @@
     "validate": "npm run lint && npm run build"
   },
   "dependencies": {
-    "p5": "^2.3.4"
+    "p5": "^2.4.0"
   },
   "devDependencies": {
     "@blwatkins/eslint-config": "^0.1.2",
