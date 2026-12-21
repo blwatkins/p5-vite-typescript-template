@@ -3,21 +3,9 @@
   "license": "MIT",
   "private": true,
   "description": "A template project for using p5.js with TypeScript and Vite.",
-  "author": {
-    "name": "Brittni Watkins",
-    "url": "https://blwatkins.github.io/"
-  },
-  "homepage": "https://github.com/blwatkins/p5-vite-typescript-template#readme",
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/blwatkins/p5-vite-typescript-template.git"
-  },
-  "bugs": {
-    "url": "https://github.com/blwatkins/p5-vite-typescript-template/issues"
-  },
   "type": "module",
   "engines": {
-    "node": "^22.23.0 || >=24"
+    "node": "^22.24.0 || ^24.24.0 || ^26.15.0"
   },
   "scripts": {
     "lint:js": "eslint -c eslint.config.js.mjs .",
