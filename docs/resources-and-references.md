@@ -1,11 +1,11 @@
 ---
-title: "Resources and References"
-layout: post
-author:
-  - Brittni Watkins
+title: 'Resources and References'
+description: 'Resources and references used to develop the p5.js TypeScript Template with Vite.'
+layout: 'custom-post'
 date: 2026-08-08
 modified_date: 2026-08-08
 toc: true
+read_time: false
 ---
 
 ## Build Pipeline

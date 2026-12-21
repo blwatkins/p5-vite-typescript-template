@@ -1,6 +1,7 @@
 ---
-title: "p5.js TypeScript Template with Vite"
-layout: page
+title: 'p5.js TypeScript Template with Vite'
+description: 'A template project for using p5.js with TypeScript and Vite.'
+layout: 'page'
 ---
 
 ## About This Project
